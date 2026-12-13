@@ -1,3 +1,12 @@
+<!-- kader-portfolio:begin -->
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/portfolio/cover-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/portfolio/cover-light.svg"><img src=".github/portfolio/cover-light.svg" alt="Birkan Kader | Interactive engineering portfolio" width="100%"></picture></p>
+
+Personal engineering portfolio built around Ankara terrain, contour lines and interactive route planning.
+
+[Portfolio](https://birkankader.com)
+
+<!-- kader-portfolio:end -->
+
 # birkankader.com
 
 Personal site of Birkan Kader, software engineer in Ankara. Kader is Turkish for fate; the site is
