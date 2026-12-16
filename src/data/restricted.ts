@@ -1,5 +1,5 @@
 // Private repositories, described without code. The count of owned private repositories comes from
-// the GitHub snapshot (npm run github:sync; 22 on 18 Oct 2026). Eight are described below in seven
+// the GitHub snapshot (npm run github:sync; 28 on 16 Dec 2026). Eight are described below in seven
 // zones, in the order the section places them; the rest are counted only. Never add internals,
 // client names or anything that came from the day job.
 import type { Lang } from './site';
@@ -19,12 +19,12 @@ export const privateTotal = github.repos.private;
 
 export const zones: Zone[] = [
   {
-    name: 'AI Bridge', repos: 2, stack: 'Kotlin, TypeScript, JCEF', last: '2026-10-18', size: 'l',
+    name: 'AI Bridge', repos: 2, stack: 'Kotlin, TypeScript, JCEF', last: '2026-10-30', size: 'l',
     text: {
-      en: 'Source of the JetBrains plugin further down this page, and of Kaşif, the earlier line it grew out of.',
-      tr: 'Bu sayfanın aşağısındaki JetBrains eklentisinin ve onun öncülü Kaşif’in kaynak kodu.',
+      en: 'Source of the JetBrains plugin further down this page, and of Kaşif, the earlier line it grew out of. The desktop app it became is open source.',
+      tr: 'Bu sayfanın aşağısındaki JetBrains eklentisinin ve onun öncülü Kaşif’in kaynak kodu. Eklentinin dönüştüğü masaüstü uygulaması ise açık kaynak.',
     },
-    status: { en: 'Shipping, 0.7', tr: 'Yayında, 0.7' },
+    status: { en: 'Plugin 0.13, now a desktop app', tr: 'Eklenti 0.13, artık masaüstünde' },
   },
   {
     name: 'Volflow', repos: 1, stack: 'Swift, SwiftUI, WebKit', last: '2026-09-08', size: 'm',
@@ -58,12 +58,12 @@ export const zones: Zone[] = [
     status: { en: 'In development', tr: 'Geliştiriliyor' },
   },
   {
-    name: 'FaturaM', repos: 1, stack: 'React Native, FastAPI, Tesseract', last: '2026-04-19', size: 's',
+    name: 'Mitoskop Studio', repos: 1, stack: 'Python, TypeScript, Rust', last: '2026-12-16', size: 's',
     text: {
-      en: 'Photograph a receipt; OCR and your own rules turn it into a budget entry.',
-      tr: 'Fişin fotoğrafını çekin; OCR ve sizin kurallarınız onu bir bütçe kaydına çevirsin.',
+      en: 'A local studio for AI-assisted 2D and 2.5D animation, from planning a series to producing it.',
+      tr: 'Yapay zekâ destekli 2D ve 2.5D animasyon için yerel bir stüdyo: bir seriyi planlamaktan üretmeye kadar.',
     },
-    status: { en: 'Paused', tr: 'Beklemede' },
+    status: { en: 'Windows releases, 0.4.12', tr: 'Windows sürümleri, 0.4.12' },
   },
 ];
 

@@ -42,7 +42,8 @@ const weekOf = (iso) => Math.floor((new Date(local(iso)).getTime() - firstWeek.g
 
 // The field log quotes each public repository's latest commit headline as written, minus the
 // bookkeeping: no conventional-commit prefix, and no message that says nothing on its own
-// (an initial commit, a merge, a version number, a single word).
+// (an initial commit, a merge, a version number, a single word). The same headline is quoted once,
+// from the repository that used it last, and the profile repository's generated commits are left out.
 const PREFIX = /^(feat|fix|docs|chore|refactor|perf|test|build|ci|style)(\([^)]*\))?!?:\s*/i;
 const turkish = (m) => /[çğıİöşüÇĞÖŞÜ]/.test(m);
 // The site sets no em or en dash, quoted commits included: a range takes a hyphen, an aside a colon.
@@ -50,25 +51,27 @@ const undash = (s) => {
   let asides = 0;
   return s.replace(/(\d)\s*[\u2013\u2014]\s*(\d)/g, '$1-$2').replace(/\s*[\u2013\u2014]\s*/g, () => (asides++ ? ', ' : ': '));
 };
-const headline = (m) => {
+const headline = (message) => {
+  // The first line in full: GraphQL's messageHeadline cuts long lines with an ellipsis.
+  const m = message.split('\n')[0].trim();
   const s = m.replace(PREFIX, '').trim();
   return undash(s === m.trim() ? s : s.charAt(0).toLocaleUpperCase(turkish(s) ? 'tr' : 'en') + s.slice(1));
 };
 const telling = (m) => {
   const s = headline(m);
-  return s.split(/\s+/).length > 1 && !/^(initial|first) commit$/i.test(s) && !/^merge\b/i.test(s) && !/^v?\d+(\.\d+)+$/.test(s);
+  return s.split(/\s+/).length > 1 && !/^(initial|first) commit$/i.test(s) && !/^merge\b/i.test(s) && !/^((release|version|bump)( to| version)?\s+)?[\w-]*?v?\d+(\.\d+)+$/i.test(s);
 };
 
 const totals = { public: 0, private: 0 };
-const recent = [];
+const quotable = []; // per public repository, its telling commits
 for (const repo of repos) {
   let after = null;
-  let latest = null;
+  const told = [];
   for (let page = 0; page < 30; page++) {
     const data = await gql(`query($name: String!, $owner: String!, $after: String, $author: ID!, $since: GitTimestamp!) {
       repository(owner: $owner, name: $name) { defaultBranchRef { target { ... on Commit {
         history(first: 100, after: $after, since: $since, author: { id: $author }) {
-          pageInfo { hasNextPage endCursor } nodes { committedDate messageHeadline url } } } } } } }`,
+          pageInfo { hasNextPage endCursor } nodes { committedDate message url } } } } } } }`,
       { owner: viewer.login, name: repo.name, after, author: viewer.id, since: since.toISOString() });
     const history = data.repository?.defaultBranchRef?.target?.history;
     if (!history) break;
@@ -78,12 +81,22 @@ for (const repo of repos) {
       const kind = repo.isPrivate ? 'private' : 'public';
       weeks[w][kind]++;
       totals[kind]++;
-      if (!repo.isPrivate && !repo.isFork && telling(c.messageHeadline) && (!latest || c.committedDate > latest.committedDate)) latest = c;
+      if (!repo.isPrivate && !repo.isFork && repo.name !== viewer.login && telling(c.message)) told.push(c);
     }
     if (!history.pageInfo.hasNextPage) break;
     after = history.pageInfo.endCursor;
   }
-  if (latest) recent.push({ repo: repo.name, date: local(latest.committedDate), message: headline(latest.messageHeadline), url: latest.url });
+  if (told.length) quotable.push({ repo, told: told.sort((a, b) => b.committedDate.localeCompare(a.committedDate)) });
+}
+// Each repository's latest headline that a more recently active repository has not quoted already.
+quotable.sort((a, b) => b.told[0].committedDate.localeCompare(a.told[0].committedDate));
+const quoted = new Set();
+const recent = [];
+for (const { repo, told } of quotable) {
+  const c = told.find((t) => !quoted.has(headline(t.message)));
+  if (!c) continue;
+  quoted.add(headline(c.message));
+  recent.push({ repo: repo.name, date: local(c.committedDate), message: headline(c.message), url: c.url });
 }
 recent.sort((a, b) => b.date.localeCompare(a.date));
 

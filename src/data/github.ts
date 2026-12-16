@@ -19,10 +19,6 @@ export const tools: { name: string; href: string; lang: string; text: Record<Lan
     text: { en: 'Moves Spotify playlists and liked songs to Apple Music, matching by ISRC first.', tr: 'Spotify çalma listelerini ve beğenilen şarkıları Apple Music’e taşır; önce ISRC ile eşleştirir.' },
   },
   {
-    name: 'Detseasy', href: 'https://github.com/Birkankader/Detseasy', lang: 'JavaScript',
-    text: { en: 'Filters and exports Türkiye’s DETSİS register of public institutions, as a desktop app.', tr: 'DETSİS’teki kamu kurumlarını filtreleyip dışa aktaran bir masaüstü uygulaması.' },
-  },
-  {
     name: 'OpencodeConfigurator', href: 'https://github.com/Birkankader/OpencodeConfigurator', lang: 'JavaScript',
     text: { en: 'Installs opencode and manages its MCP servers, skills and plugins from one screen.', tr: 'opencode’u kurar; MCP sunucularını, skill’leri ve eklentileri tek ekrandan yönetir.' },
   },

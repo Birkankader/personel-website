@@ -1,58 +1,18 @@
 {
-  "generated": "2026-10-18",
+  "generated": "2026-12-16",
   "login": "Birkankader",
   "repos": {
-    "total": 49,
-    "public": 27,
-    "private": 22
+    "total": 59,
+    "public": 31,
+    "private": 28
   },
-  "contributions": 1134,
+  "contributions": 1859,
   "commits": {
-    "total": 1042,
-    "public": 513,
-    "private": 529
+    "total": 1741,
+    "public": 954,
+    "private": 787
   },
   "weeks": [
-    {
-      "start": "2025-10-19",
-      "public": 0,
-      "private": 0
-    },
-    {
-      "start": "2025-10-26",
-      "public": 18,
-      "private": 0
-    },
-    {
-      "start": "2025-11-02",
-      "public": 0,
-      "private": 0
-    },
-    {
-      "start": "2025-11-09",
-      "public": 0,
-      "private": 0
-    },
-    {
-      "start": "2025-11-16",
-      "public": 0,
-      "private": 0
-    },
-    {
-      "start": "2025-11-23",
-      "public": 0,
-      "private": 0
-    },
-    {
-      "start": "2025-11-30",
-      "public": 0,
-      "private": 0
-    },
-    {
-      "start": "2025-12-07",
-      "public": 0,
-      "private": 0
-    },
     {
       "start": "2025-12-14",
       "public": 0,
@@ -270,21 +230,79 @@
     },
     {
       "start": "2026-10-11",
-      "public": 6,
+      "public": 15,
       "private": 205
     },
     {
       "start": "2026-10-18",
-      "public": 2,
-      "private": 14
+      "public": 29,
+      "private": 61
+    },
+    {
+      "start": "2026-10-25",
+      "public": 72,
+      "private": 74
+    },
+    {
+      "start": "2026-11-01",
+      "public": 81,
+      "private": 8
+    },
+    {
+      "start": "2026-11-08",
+      "public": 41,
+      "private": 0
+    },
+    {
+      "start": "2026-11-15",
+      "public": 45,
+      "private": 16
+    },
+    {
+      "start": "2026-11-22",
+      "public": 80,
+      "private": 24
+    },
+    {
+      "start": "2026-11-29",
+      "public": 32,
+      "private": 46
+    },
+    {
+      "start": "2026-12-06",
+      "public": 48,
+      "private": 21
+    },
+    {
+      "start": "2026-12-13",
+      "public": 24,
+      "private": 22
     }
   ],
   "recent": [
     {
+      "repo": "ai-bridge-desktop",
+      "date": "2026-12-16",
+      "message": "Know a locked screen, refuse what it blocks and keep the controls",
+      "url": "https://github.com/Birkankader/ai-bridge-desktop/commit/1965233f650e928db3e94309bf8825fc59687673"
+    },
+    {
+      "repo": "gis-demo-helper",
+      "date": "2026-12-13",
+      "message": "Refresh project portfolio presentation",
+      "url": "https://github.com/Birkankader/gis-demo-helper/commit/b127df58eeec76fdc852a0a177c668ce500726fb"
+    },
+    {
+      "repo": "izlek-releases",
+      "date": "2026-12-11",
+      "message": "Publish İzlek 0.8 update feed",
+      "url": "https://github.com/Birkankader/izlek-releases/commit/30b8e96100765fd4b8ea28fcf70c4e1ef7f4f51b"
+    },
+    {
       "repo": "personel-website",
-      "date": "2026-10-18",
-      "message": "Publish AI Bridge plugin 0.7",
-      "url": "https://github.com/Birkankader/personel-website/commit/e5fd8ecd2e54daf3d89fb478ebbecf5fad34f9a9"
+      "date": "2026-10-27",
+      "message": "Publish AI Bridge plugin 0.13",
+      "url": "https://github.com/Birkankader/personel-website/commit/0d6c794414c3958f718958257efca90374c2379b"
     },
     {
       "repo": "WhaleCode",
@@ -309,24 +327,6 @@
       "date": "2026-07-02",
       "message": "MD converter (PDF/DOCX/HTML) scaffold",
       "url": "https://github.com/Birkankader/MDConverter/commit/d64e0cf2b003d652e2666e7a8e63c961febc7a52"
-    },
-    {
-      "repo": "vulfyn",
-      "date": "2026-06-23",
-      "message": "Vulfyn site: landing, support, privacy",
-      "url": "https://github.com/Birkankader/vulfyn/commit/d73300258b23f5b06aeca57a3a152613b2e4d4fa"
-    },
-    {
-      "repo": "tmap-milsymbol",
-      "date": "2026-04-08",
-      "message": "Add fetch-upstream command for automatic JS→TSV mapping sync",
-      "url": "https://github.com/Birkankader/tmap-milsymbol/commit/c711f58311355e4fe7d86f68d3229a928067eea6"
-    },
-    {
-      "repo": "Hacrandevu",
-      "date": "2026-03-24",
-      "message": "Ignore hidden login fields when checking post-login state",
-      "url": "https://github.com/Birkankader/Hacrandevu/commit/37c936e6dd300a0074bb3d46c184a16a5b78e99f"
     }
   ]
 }

@@ -9,14 +9,16 @@ const { lang } = Astro.props;
 const t = ui[lang].about;
 const plugins = pluginReleases();
 const open = [
+  { name: 'ai-bridge-desktop', href: 'https://github.com/Birkankader/ai-bridge-desktop', note: 'Rust, AGPL' },
   { name: 'WhaleCode', href: 'https://github.com/Birkankader/WhaleCode', note: 'Rust, MIT' },
   { name: 'tmap-milsymbol', href: 'https://github.com/Birkankader/tmap-milsymbol', note: 'Java, MIT' },
   { name: 'Catcot', href: 'https://github.com/Birkankader/Catcot', note: 'Python' },
   { name: 'gis-demo-helper', href: 'https://github.com/Birkankader/gis-demo-helper', note: 'TypeScript' },
 ];
 const desktop = [
+  { name: 'AI Bridge', href: 'https://github.com/Birkankader/ai-bridge-releases/releases', note: 'Windows' },
   { name: 'ChalkNotes', href: 'https://github.com/Birkankader/chalknotes-releases', note: 'Windows' },
-  { name: 'Detseasy', href: 'https://github.com/Birkankader/Detseasy', note: 'JavaScript' },
+  { name: 'Mitoskop Studio', href: 'https://github.com/Birkankader/Mitoskop-Studio-Releases/releases', note: 'Windows' },
 ];
 ---
 <Base lang={lang} page="about" title={t.metaTitle} description={t.description}>

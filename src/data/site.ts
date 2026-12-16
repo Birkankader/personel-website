@@ -5,7 +5,7 @@
 //   engineer since Dec 2020 (from the previous version of this site). The 50%, 20% and Java 8 to 11
 //   figures are Birkan's own, carried over from that site.
 //   App Store: Volflow (released 25 Jun 2026, 1.0.9), Vulfyn (23 Jun 2026, 1.1), Wildmate
-//   (2 Jun 2026, 1.2.1), checked with the iTunes lookup API on 18 Oct 2026.
+//   (2 Jun 2026, 1.2.1), checked with the iTunes lookup API on 16 Dec 2026.
 //   GitHub numbers come from src/data/github.json (npm run github:sync).
 
 export type Lang = 'en' | 'tr';
@@ -113,6 +113,8 @@ export const ui = {
         { week: '2026-08-23', text: 'ChalkNotes, a local-first notes app.' },
         { week: '2026-09-13', text: 'Arcade Machine 0.1 for the office.' },
         { week: '2026-10-11', text: 'AI Bridge, from 0.1 to 0.7 in three days.' },
+        { week: '2026-11-01', text: 'AI Bridge leaves the IDE as a desktop app.' },
+        { week: '2026-12-13', text: 'Mitoskop Studio, an animation studio, for Windows.' },
       ],
       recentTitle: 'Latest public commits, as I wrote them',
       alsoTitle: 'Also on GitHub',
@@ -160,7 +162,7 @@ export const ui = {
       showLines: 'Show the contours',
       bio: [
         'I’m Birkan Kader (Sifa Birkan Kader on paper), a software engineer in Ankara. Since 2019 I have been at HAVELSAN, building map software for defense systems: desktop GIS in Java and OpenGL, web maps in React and CesiumJS, route planning, terrain analysis and military symbology.',
-        'Outside work I build the tools I want to use: three iOS apps on the App Store, three JetBrains plugins in my own repository, a desktop notes app and a handful of AI developer tools. I like work you can measure. A shorter route, a frame that draws faster, a plugin a colleague installs on a Monday morning.',
+        'Outside work I build the tools I want to use: three iOS apps on the App Store, three JetBrains plugins in my own repository, desktop apps such as AI Bridge, a coding app with its own agent, and a handful of smaller developer tools. I like work you can measure. A shorter route, a frame that draws faster, a plugin a colleague installs on a Monday morning.',
         'Off screen: art books and specialty coffee.',
       ],
       careerTitle: 'Career',
@@ -309,6 +311,8 @@ export const ui = {
         { week: '2026-08-23', text: 'ChalkNotes: yerel öncelikli bir not uygulaması.' },
         { week: '2026-09-13', text: 'Ofis için Arcade Machine 0.1.' },
         { week: '2026-10-11', text: 'AI Bridge üç günde 0.1’den 0.7’ye.' },
+        { week: '2026-11-01', text: 'AI Bridge IDE’den çıkıp masaüstü uygulaması oluyor.' },
+        { week: '2026-12-13', text: 'Mitoskop Studio: Windows için bir animasyon stüdyosu.' },
       ],
       recentTitle: 'Son açık commit’ler, yazdığım gibi',
       alsoTitle: 'GitHub’da ayrıca',
@@ -356,7 +360,7 @@ export const ui = {
       showLines: 'Eğrileri göster',
       bio: [
         'Ben Birkan Kader (resmî kayıtlarda Sifa Birkan Kader), Ankara’da yazılım mühendisiyim. 2019’dan beri HAVELSAN’dayım ve savunma sistemleri için harita yazılımı geliştiriyorum: Java ve OpenGL ile masaüstü CBS, React ve CesiumJS ile web haritaları, rota planlama, arazi analizi ve askerî semboloji.',
-        'İş dışında kendi kullanmak istediğim araçları yapıyorum: App Store’da üç iOS uygulaması, kendi depomda üç JetBrains eklentisi, bir masaüstü not uygulaması ve bir avuç yapay zekâ geliştirici aracı. Sonucu ölçülebilen işleri seviyorum. Daha kısa bir rota, daha hızlı çizilen bir kare, bir iş arkadaşımın pazartesi sabahı kurduğu bir eklenti.',
+        'İş dışında kendi kullanmak istediğim araçları yapıyorum: App Store’da üç iOS uygulaması, kendi depomda üç JetBrains eklentisi, kendi ajanı olan kodlama uygulaması AI Bridge gibi masaüstü uygulamaları ve bir avuç küçük geliştirici aracı. Sonucu ölçülebilen işleri seviyorum. Daha kısa bir rota, daha hızlı çizilen bir kare, bir iş arkadaşımın pazartesi sabahı kurduğu bir eklenti.',
         'Ekran dışında: sanat kitapları ve nitelikli kahve.',
       ],
       careerTitle: 'Kariyer',
